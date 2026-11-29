@@ -2,7 +2,7 @@ import json
 from serpion import SerpionClient, SerpionError
 
 # Ücretsiz 100 kredi ve anahtar için: https://serpion.space
-client = SerpionClient(api_key="srp_live_5a222b34cbb5a62a11632e38a7466127f25298cc")
+client = SerpionClient(api_key="srp_Exmp")
 
 try:
     # 1. Google Arama Örneği
